@@ -1,0 +1,17 @@
+/* Модален прозорец за страница от ръководството */
+.shade {
+  position: fixed; inset: 0; z-index: 20; background: #020911eb;
+  display: flex; flex-direction: column; align-items: center;
+}
+.shade .bar { background: var(--panel); width: 100%; min-height: 58px; padding: 9px 3vw; }
+.shade .bar strong { font-size: 14px; }
+.shade button { font-size: 13px; }
+.shade .close { font-size: 20px; line-height: 1.1; }
+.paper { width: 100%; overflow: auto; flex: 1; text-align: center; }
+.paper img { width: 100%; max-width: 1000px; display: block; margin: auto; cursor: zoom-in; }
+.paper img.wide { max-width: 1450px; }
+.paper img.big { max-width: none; width: auto; cursor: zoom-out; }
+@media (max-width: 830px) {
+  .shade .bar { flex-wrap: nowrap; }
+  .shade .bar strong { font-size: 12px; }
+}

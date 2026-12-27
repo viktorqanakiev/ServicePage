@@ -1,0 +1,17 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b141f;
+  --bg-aside: #0b1521;
+  --panel: #101d2a;
+  --edge: #283b4f;
+  --muted: #a1b5c5;
+  --accent: #68b5ff;
+  --sel: #12355a;
+  --text: #eff7fc;
+  --text-soft: #c3d2e0;
+  --warn-bg: #34291d;
+  --warn-text: #ffdaa5;
+  --header-h: 68px;
+  --aside-w: clamp(236px, 19%, 292px);
+  --info-w: clamp(290px, 24%, 385px);
+}

@@ -1,0 +1,24 @@
+.sidebar { padding: 18px 12px; overflow: auto; background: var(--bg-aside); min-height: 0; }
+.menu { display: flex; flex-direction: column; gap: 6px; }
+.menu > button {
+  background: transparent; display: flex; align-items: center; text-align: left;
+  padding: 14px 12px; border: 1px solid transparent; font-size: 15px; line-height: 1.35;
+  color: #cedcea; margin-bottom: 3px;
+}
+.menu > button svg {
+  flex: none; width: 22px; height: 22px; color: #90acc4; margin-right: 13px;
+  stroke: currentColor; fill: none; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+}
+.menu > button:hover { background: #152e47; border-color: #264c71; color: #89c7ff; }
+.menu > button[aria-current='page'] {
+  background: #102e50; border-color: #1d4973; box-shadow: inset 3px 0 #429dff;
+  color: #fafcff; font-weight: bold;
+}
+.menu > button[aria-current='page'] svg { color: #61b4ff; }
+@media (max-width: 830px) {
+  .sidebar { padding: 7px; overflow: visible; }
+  .menu { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+  .menu > button { flex-direction: column; text-align: center; padding: 8px 1px; font-size: 12px; overflow-wrap: anywhere; }
+  .menu > button svg { margin: 0 0 6px; width: 20px; height: 20px; }
+  .menu > button[aria-current='page'] { box-shadow: inset 0 -2px #429dff; }
+}

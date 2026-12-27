@@ -1,0 +1,3 @@
+.tools button:disabled { opacity: .4; cursor: default; }
+.tools button:disabled:hover { background: var(--panel); border-color: var(--edge); color: inherit; }
+.spot { transition: fill .08s; }

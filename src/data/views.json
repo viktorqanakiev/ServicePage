@@ -1,0 +1,117 @@
+[
+ {
+  "id": "hydro",
+  "name": "Хидромодул",
+  "title": "Вътрешно тяло",
+  "image": "/images/view0.webp",
+  "size": [
+   1536,
+   2048
+  ],
+  "base": [
+   76,
+   15,
+   1340,
+   2033
+  ],
+  "shot": null,
+  "clip": "frame",
+  "manualPage": null
+ },
+ {
+  "id": "mcc1753",
+  "name": "MCC-1753",
+  "title": "Основна платка",
+  "image": "/images/view1.webp",
+  "size": [
+   2048,
+   1536
+  ],
+  "base": [
+   207,
+   266,
+   1450,
+   1088
+  ],
+  "shot": [
+   308,
+   340,
+   1256,
+   924
+  ],
+  "clip": null,
+  "manualPage": 41
+ },
+ {
+  "id": "mcc1755",
+  "name": "MCC-1755",
+  "title": "Допълнителна платка",
+  "image": "/images/view2.webp",
+  "size": [
+   2048,
+   1536
+  ],
+  "base": [
+   105,
+   218,
+   1760,
+   1320
+  ],
+  "shot": [
+   205,
+   318,
+   1560,
+   1094
+  ],
+  "clip": null,
+  "manualPage": 42
+ },
+ {
+  "id": "terminals",
+  "name": "Клеморед",
+  "title": "Клеморед",
+  "image": "/images/view3.webp",
+  "size": [
+   2048,
+   1536
+  ],
+  "base": [
+   144,
+   890,
+   1740,
+   640
+  ],
+  "shot": [
+   375,
+   1015,
+   1260,
+   275
+  ],
+  "clip": "stripCrop",
+  "manualPage": 30
+ },
+ {
+  "id": "mcc1755b",
+  "name": "MCC-1755",
+  "title": "Допълнителна платка",
+  "image": "/images/view3.webp",
+  "size": [
+   2048,
+   1536
+  ],
+  "base": [
+   184,
+   32,
+   1580,
+   840
+  ],
+  "shot": [
+   356,
+   60,
+   1200,
+   738
+  ],
+  "clip": "pcbCrop",
+  "manualPage": 30
+ }
+]
